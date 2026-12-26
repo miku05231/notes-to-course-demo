@@ -1,0 +1,16 @@
+# BIO 101 - messy notes before the final
+
+CELL ENERGY (prof said: know where each step happens!!)
+- photosynthesis: 6CO2 + 6H2O + light -> C6H12O6 + 6O2, in chloroplast
+- light reactions = thylakoid membrane. split water, release O2, make ATP + NADPH
+- calvin cycle = stroma. uses ATP + NADPH, fixes CO2 w/ rubisco. makes G3P. no light needed directly
+
+RESPIRATION
+- glycolysis - cytosol, glucose -> 2 pyruvate, net 2 ATP, 2 NADH, no oxygen needed
+- pyruvate -> acetyl-CoA -> krebs (mito matrix), CO2 comes out here
+- ETC - inner mito membrane, O2 is final electron acceptor -> water. most of the ATP
+- total approx 30-32 ATP per glucose (old books say 36-38)
+
+FERMENTATION - no O2. point is to get NAD+ back!! lactic acid (muscle) / ethanol + CO2 (yeast)
+
+* always mix up: photosynthesis vs respiration, NADH vs NADPH
