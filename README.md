@@ -14,4 +14,4 @@ The lessons and answers were written by AI from the notes. Check key facts befor
 
 This was built with a skill I sell for $5. It works with Claude Code, Codex, Cursor and other agents that can run Node.js:
 
-https://www.agensi.io/skills/turn-notes-into-an-interactive-study-course-with-quizzes
+https://www.agensi.io/skills/study-guide-maker-notes-to-interactive-course-quizzes
